@@ -1,0 +1,1222 @@
+/**
+ * Main CSS Stylesheet
+ *
+ * @package templateSystem
+ * @copyright Copyright 2003-2007 Zen Cart Development Team
+ * @copyright Portions Copyright 2003 osCommerce
+ * @license http://www.zen-cart.com/license/2_0.txt GNU Public License V2.0
+ * @version $Id: stylesheet.css 5952 2007-03-03 06:18:46Z drbyte $
+ */
+
+
+body {
+	margin: 0;
+	font-family: verdana, arial, helvetica, sans-serif;
+	font-size: 62.5%;
+	color: #000000;
+/*	background-color: #ffffff !important;*/
+	}
+    
+
+
+/* 真正调整图像和文字的间距 */
+a img {
+    border-color: black;
+    /*margin-left: 15em;*/
+    margin-bottom: 1.75em;
+    margin-top: 1.75em;
+    background-color: white;
+    margin-left: 1em;
+    /*border-left-width: 30px;*/
+    color: white;
+    /*margin: 3em 0em 0em 0em;*/
+    /*border: none;*/ 
+    }
+    
+/* 这一段代码需要之后斟酌*/
+a:link, #navEZPagesTOC ul li a {
+	color: #ffffff;
+    margin-top: 10em;
+    margin-bottom: 0px;
+    /*margin-left: 5px;*/
+    padding-top: 0px;
+    padding-bottom: 0px;
+    /*padding-right: 50px; */
+	text-decoration: none;
+	}
+
+/*改变product listing 字体的颜色 */
+a:visited {
+	color: #ffffff;
+	text-decoration: none;
+	}
+
+a:hover, #navEZPagesTOC ul li a:hover, #navSupp ul li a:hover, #navCatTabs ul li a:hover {
+    /*margin-left: -30px;*/
+	color: #000000;
+	}
+
+a:active {
+	color: #0000FF;
+	}
+
+h1 {
+	font-size: 1.5em;
+    padding-right: 0px;
+	color: white; /*改变首页字体的颜色*/
+    margin-right: 0px;
+    text-align: center;
+    /*margin: 0.8em; */
+	}
+
+h2 {
+	font-size: 1.4em;
+    color: white;
+    text-align: center;
+	}
+
+h3 {
+	font-size: 1.3em;
+    /*text-align: center;*/
+    color: white;
+	}
+    
+
+h4, h5, h6, LABEL, h4.optionName, LEGEND, ADDRESS, .sideBoxContent, .larger{
+    color: white;
+	font-size: 1.3em;
+	}
+
+.biggerText {
+	font-size: 1.2em;
+	}
+
+/*调整product价格，title的位置 */
+h1, h2, h3, h4, h5, h6 {
+    /*margin-bottom: 0em;*/
+    padding-bottom: 0px;
+	/*margin: 0.3em 0;*/
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-bottom: 10px!important;
+	}
+
+/*  Might uncomment either or both of these if having problems with IE peekaboo bug:
+h1, h2, h3, h4, h5, h6, p {
+	position: relative;
+	}
+*html .centerColumn {
+	height: 1%;
+	}
+*/
+
+CODE {
+	font-family: arial, verdana, helvetica, sans-serif;
+	font-size: 1em;
+	}
+
+FORM, SELECT, INPUT {
+	display: inline;
+	font-size: 1em;
+	margin: 0.1em;
+ 
+	}
+
+TEXTAREA {
+	margin: auto;
+	display: block;
+	width: 95%;
+	}
+
+input:focus, select:focus, textarea:focus {
+	background: #E4FEF5;
+	}
+
+FIELDSET {
+	padding: 0.5em;
+	margin: 0.5em 0em;
+	border: 1px solid #cccccc;
+	}
+
+LEGEND {
+	font-weight: bold;
+	padding: 0.3em;
+	color: white;
+	}
+
+LABEL, h4.optionName {
+	line-height: 1.5em;
+	padding: 0.2em;
+	}
+
+LABEL.checkboxLabel, LABEL.radioButtonLabel {
+	margin: 0.5em 0.3em;
+	}
+
+#logo, .centerBoxContents, .specialsListBoxContents, .categoryListBoxContents, .centerBoxContentsAlsoPurch, .attribImg {
+	float: left;
+    margin-top: -2.0em;
+    border-color: black;
+    background-color: black;
+	}
+
+LABEL.inputLabel {
+    border-color: black;
+	width: 9em;
+	float: left;
+	}
+
+LABEL.inputLabelPayment {
+	width: 14em;
+	float: left;
+	padding-left: 2.5em;
+	}
+
+LABEL.selectLabel, LABEL.switchedLabel, LABEL.uploadsLabel {
+	width: 11em;
+	float: left;
+	}
+
+#checkoutPayment LABEL.radioButtonLabel {
+	font-weight: bold;
+	}
+
+P, ADDRESS {
+	padding: 0.5em;
+    clear: both;
+	}
+
+ADDRESS {
+	font-style: normal;
+	}
+
+.clearBoth {
+	clear: both;
+	}
+
+/* product category sidebox 设置 */
+HR {
+	height: 1px;
+	margin-top: 0.5em;
+	border: none;
+	border-bottom: 1px solid #ffffff;
+	}
+
+/*warnings, errors, messages*/
+.messageStackWarning, .messageStackError, .messageStackSuccess, .messageStackCaution {
+	line-height: 1.8em;
+	padding: 0.2em;
+	border: 1px solid #9a9a9a;
+	}
+
+.messageStackWarning, .messageStackError {
+	background-color: #ff0000;
+	color: #ffffff;
+	}
+
+.messageStackSuccess {
+	background-color: #99FF99;
+	color: #000000;
+	}
+
+.messageStackCaution {
+	background-color: #FFFF66;
+	color: #000000;
+	}
+
+/*wrappers - page or section containers*/
+#mainWrapper {
+	background-color: #ffffff;
+	text-align: left;
+	width: 1024px;
+    /*padding-top: 0em;*/
+    padding-bottom: 5em;
+	vertical-align: top;
+	border: 1px solid #000000;
+	}
+
+#headerWrapper, #contentMainWrapper, #logoWrapper, #cartBoxListWrapper, #ezPageBoxList, #cartBoxListWrapper ul, #ezPageBoxList ul, #mainWrapper, #popupAdditionalImage, #popupImage {
+	margin: 0em;
+	padding: 0em;
+    /* 改变 Huge Spacing Problem */
+    /*height: 100px;*/
+   /* background-color: black;*/
+    background-color: black;
+	}
+
+#logoWrapper{
+	background-image: url(../images/header_bg.jpg);
+	background-repeat: repeat-x;
+	background-color: #000000;
+    /*color: black;*/
+	height:75px;
+	}
+
+#navColumnOneWrapper, #navColumnTwoWrapper, #mainWrapper {
+    
+	margin: auto;
+	} 
+#navColumnOneWrapper, #navColumnTwoWrapper {
+	margin-left: 0.5em;
+	margin-right: 0.5em;
+	}
+	
+#tagline {
+	color:#000000;
+	font-size: 2em;
+	text-align : center;
+	vertical-align: middle;
+	}
+
+#sendSpendWrapper {
+	border: 1px solid #cacaca;
+	float: right;
+	margin: 0em 0em 1em 1em;
+	}
+
+.floatingBox, #accountLinksWrapper, #sendSpendWrapper, #checkoutShipto, #checkoutBillto, #navEZPagesTOCWrapper {
+	margin: 0;
+	width: 47%;
+	}
+
+.wrapperAttribsOptions {
+	margin: 0.3em 0em;
+	}
+
+/*navigation*/
+
+.navSplitPagesResult {}
+.navSplitPagesLinks {}
+
+.navNextPrevCounter {
+	margin: 0em;
+	font-size: 0.9em;
+	}
+.navNextPrevList {
+	display: inline;
+	white-space: nowrap;
+	margin: 0;
+	padding: 0.5em 0em;
+	list-style-type: none;
+	}
+
+#navMainWrapper, #navSuppWrapper, #navCatTabsWrapper {
+	margin: 0em;
+	background-color: #000000;
+	background-image: url(../images/tile_back.gif);
+	padding: 0.5em 0.2em;
+    /*可以被调整 以便*/
+    /*margin-left: 15em;*/
+    /*border-color: black;*/
+	font-weight: bold;
+	color: #000000;
+	height: 1%;
+	}
+
+#navCatTabsWrapper {
+	background-color: #000000;
+	color: #000000;
+	background-image:none;
+}
+
+#navMain ul, #navSupp ul, #navCatTabs ul {
+	margin: 0;
+	padding: 0.5em 0em;
+	list-style-type: none;
+	text-align: center;
+	line-height: 1.5em;
+	}
+
+#navMain ul li, #navSupp ul li, #navCatTabs ul li {
+	display: inline;
+	}
+
+#navMain ul li a, #navSupp ul li a, #navCatTabs ul li a {
+	text-decoration: none;
+	padding: 0em 0.5em;
+	margin: 0;
+	color: #ffffff;
+	white-space: nowrap;
+	}
+
+#navCatTabs ul li a {
+	color: #9a9a9a;
+	}
+
+#navEZPagesTOCWrapper {
+	font-weight: bold;
+	float: right;
+	height: 1%;
+	border: 1px solid #9a9a9a;
+	}
+
+#navEZPagesTOC ul {
+	margin: 0;
+	padding: 0.5em 0em;
+	list-style-type: none;
+	line-height: 1.5em;
+	}
+
+#navEZPagesTOC ul li {
+	white-space: nowrap;
+	}
+
+#navEZPagesTOC ul li a {
+	padding: 0em 0.5em;
+	margin: 0;
+	}
+/*调整过大的间隔 （logo和product list）*/
+#navCategoryIcon, .buttonRow, #indexProductListCatDescription {
+	margin: 0em;
+	}
+
+#navMainSearch {
+	float: right;
+ 
+	}
+
+#navBreadCrumb {
+	padding: 0.5em 0.5em;
+   /* margin-bottom: 1px; */
+    padding-top: 4px;
+	background-color: #ffffff;
+   /* margin-top: 2em; */
+	font-size: 0.95em;
+	font-weight: bold;
+	margin: 0em;
+	}
+
+#navEZPagesTop {
+	background-color: red;
+	background-image: url(../images/tile_back.gif);
+	font-size: 0.95em;
+	font-weight: bold;
+    color: white;
+	margin: 0em;
+	padding: 0.5em;
+	}
+
+/*#navColumnOne, #navColumnTwo {
+	background-color: transparent;
+	}
+*/
+
+/*The main content classes*/
+#contentColumnMain, #navColumnOne, #navColumnTwo, .centerBoxContents, .specialsListBoxContents, .categoryListBoxContents, .additionalImages, .centerBoxContentsSpecials, .centerBoxContentsAlsoPurch, .centerBoxContentsFeatured, .centerBoxContentsNew, .alert {
+	vertical-align: top;
+    background-color: white;
+    border-color: black;
+    border-bottom-width: 10em;
+    /*border-width: 10em; */
+    /*margin-top: 2em;
+    border-bottom: 10em;
+    padding-top: 0px;
+    padding-bottom: 10px; */
+    /*border-right-width: 10px;*/
+    /*border: black;*/
+	}
+
+/*.content,*/ #productDescription, .shippingEstimatorWrapper {
+	/*font-size: 1.2em;*/
+    margin-top: -140px;
+    margin-left: 80px;
+    margin-right: -40px;
+	padding: 3em;
+	}
+
+.alert {
+	color: white;
+    background-color: black;
+	margin-left: 0.5em;
+	}
+.advisory {}
+.important {
+	font-weight: bold;
+	}
+.notice {}
+.rating{}
+.gvBal {
+	float: right;
+	}
+    
+    /*调整product list 边框对齐设定 最重要的显示设定*/
+
+.centerColumn, #bannerOne, #bannerTwo, #bannerThree, #bannerFour, #bannerFive, #bannerSix {
+   /* padding-top: 200em;*/
+   /* 调整页面的宽度 */
+    width: 998px; /*default value 920px */
+    border-style: solid;
+    border-right-width: 0px;
+    border-top-width: 0px;
+    border-bottom-width: 0px;
+    border-left-width: 0px;
+    margin-top: 3.6em;
+    border-color: white;  /*可以是black 为了之前的设计 */
+	padding: 0.8em; 
+    background-color: black;
+    color: white;
+	} 
+
+.smallText, #siteinfoLegal, #siteinfoCredits, #siteinfoStatus, #siteinfoIP {
+	font-size: 0.9em;
+	}
+
+/*Shopping Cart Display*/
+#cartAdd {
+	float: right;
+	text-align: center;
+    margin-top: -7em;
+    margin-left: 5.0em;
+    margin-right: 40em;
+    margin-bottom: 0em;
+	/*border: 1px solid #ffffff;*/
+    /*color: black;*/
+	padding: 3em;
+	}
+
+.tableHeading TH {
+	border-bottom: 1px solid #9a9a9a;
+    background-color: white;
+    border-color: black;
+	}
+
+.tableHeading, #cartSubTotal {
+	background-color: #e9e9e9;
+	 }
+
+#cartSubTotal {
+	border-top: 1px solid #000000;
+	font-weight: bold;
+	text-align: right;
+	line-height: 2.2em;
+	padding-right: 2.5em;
+    background-color: white;
+    /*color: white;*/
+	}
+
+.tableRow, .tableHeading, #cartSubTotal {
+	height: 2.2em;
+	}
+
+.cartProductDisplay, .cartUnitDisplay, .cartTotalDisplay, .cartRemoveItemDisplay, .cartQuantityUpdate, .cartQuantity, #cartInstructionsDisplay, .cartTotalsDisplay {
+	padding: 0.5em 0em;
+    background-color: white;
+    color: black;
+	}
+    
+#cartInstructionsDisplay {
+color: #000000;
+background-color: white;
+font-weight: bold;
+font-size: 1.5em;
+}
+
+.cartUnitDisplay, .cartTotalDisplay {
+	text-align: right;
+	padding-right: 0.2em;
+	}
+
+#scUpdateQuantity {
+	display: none;
+    width: 2em;
+	}
+
+.cartQuantity {
+	width: 4.7em;
+	}
+
+.cartNewItem {
+	color: #000000;
+	position: relative;  /*do not remove-fixes stupid IEbug*/
+	}
+
+.cartOldItem {
+	color: #000000;
+	position: relative;  /*do not remove-fixes stupid IEbug*/
+	}
+
+.cartBoxTotal {
+	text-align: right;
+	font-weight: bold;
+	}
+
+.cartRemoveItemDisplay {
+	width: 3.5em;
+	}
+
+.cartAttribsList {
+	margin-left: 1em;
+	}
+
+#mediaManager {
+	width: 50%; 
+	margin: 0.2em;
+	padding: 0.5em;
+	background-color: #E4FEf5;
+	border: 1px solid #003D00;
+	}
+.mediaTitle {
+	float: left;
+	}
+.mediaTypeLink {
+	float: right;
+	}
+
+.normalprice, .productSpecialPriceSale {
+	text-decoration: line-through;
+	}
+
+.productSpecialPrice, .productSalePrice, .productSpecialPriceSale, .productPriceDiscount {
+	color: #ff0000;
+	}
+
+.orderHistList {
+	margin: 1em;
+	padding: 0.2em 0em;
+	list-style-type: none;
+	} 
+
+#cartBoxListWrapper ul, #ezPageBoxList ul {
+	list-style-type: none;
+	}
+
+#cartBoxListWrapper li, #ezPageBoxList li, .cartBoxTotal {
+	margin: 0;
+	padding: 0.2em 0em;
+	} 
+
+#cartBoxEmpty, #cartBoxVoucherBalance {
+	font-weight: bold;
+	}
+
+.totalBox {
+	width: 5.5em;
+	text-align: right;
+	padding: 0.2em;
+	}
+
+.lineTitle, .amount {
+	text-align: right;
+	padding: 0.2em;
+	}
+
+.amount {
+	width: 5.5em;
+	}
+
+/*Image Display*/
+#productMainImage, #reviewsInfoDefaultProductImage, #productReviewsDefaultProductImage, #reviewWriteMainImage {
+	margin: 0em 1em 1em 0em ;
+	}
+
+.categoryIcon {}
+
+#cartImage {
+    
+    background-color: white;
+	margin: 0.5em 1em;
+	}
+
+/*Attributes*/
+.attribImg {
+	width: 20%;
+	margin: 0.3em 0em;
+}
+
+.attributesComments {}
+
+/* 额外的图像调整 */
+/*.additionalImages {
+    border-left: solid black 60px;
+    border-right: solid black 60px;
+   /* border-top: solid black 60px;*/
+    /*padding-bottom: em;*/
+	/*margin: -10em 0em;*/
+    /*padding-top: 40px; /*调整additional image之间的宽度 */
+    /*width: 150% !important;
+	width: 80em !important;
+    /*margin-top: 1000px;*/
+        
+.additionalImages img, .additionalImages a {
+    float: none;}
+    
+	
+/*list box contents*/
+.centerBoxContents, .specialsListBoxContents, .categoryListBoxContents, .additionalImages, .centerBoxContentsSpecials, .centerBoxContentsAlsoPurch, .centerBoxContentsFeatured, .centerBoxContentsNew {
+	margin: 1em 0em;
+	}
+
+.centerBoxWrapper {
+	border: 1px solid #9a9a9a;
+	height: 1%;
+	margin: 1.1em 0;
+	}
+
+h2.centerBoxHeading {
+	font-size: 1.3em;
+    /*background-color: black;*/
+	color: #000000;
+	}
+
+/*sideboxes*/
+.columnLeft {}
+
+h3.leftBoxHeading, h3.leftBoxHeading a,
+h3.rightBoxHeading, h3.rightBoxHeading a {
+    /*margin-top: 0px;*/
+	font-size: 1em;
+	color: black;
+    /*padding-right: 10em;*/
+    background-color: white;
+	}
+#manufacturersHeading, #currenciesHeading, #musicgenresHeading, #recordcompaniesHeading, #searchHeading, #search-headerHeading {
+	font-size: 0.9em;
+    background-color: white;
+	color: black;
+}
+
+.leftBoxHeading, .centerBoxHeading, .rightBoxHeading {
+	margin: 0em;
+	background-color: #ffffff;
+    /*color: black; */
+	background-image: url(../images/tile_back.gif);
+	padding: 0.5em 0.2em;
+	}
+
+.leftBoxContainer, .rightBoxContainer {
+	margin: 0em;
+	border: 1px solid #ffffff;
+	border-bottom: 1px solid #000000;
+	margin-top: 0.3em;
+	}
+
+.sideBoxContent {
+	background-color: #ffffff;
+    margin-bottom: 0em;
+	padding: 0.4em;
+	}
+
+h3.leftBoxHeading a:hover, h3.rightBoxHeading a:hover {
+	color: #000000;
+	text-decoration: none;
+	} 
+
+.rightBoxHeading a:visited, .leftBoxHeading a:visited, .centerBoxHeading a:visited {
+	color: #FFFFFF;
+	}
+
+.centeredContent, TH, #cartEmptyText, #cartBoxGVButton, #cartBoxEmpty, #cartBoxVoucherBalance, #navCatTabsWrapper, #navEZPageNextPrev, #bannerOne, #bannerTwo, #bannerThree, #bannerFour, #bannerFive, #bannerSix, #siteinfoLegal, #siteinfoCredits, #siteinfoStatus, #siteinfoIP, .center, .cartRemoveItemDisplay, .cartQuantityUpdate, .cartQuantity, .cartTotalsDisplay, #cartBoxGVBalance, .leftBoxHeading, .centerBoxHeading,.rightBoxHeading, .productListing-data, .accountQuantityDisplay, .ratingRow, LABEL#textAreaReviews, #productMainImage, #reviewsInfoDefaultProductImage, #productReviewsDefaultProductImage, #reviewWriteMainImage, .centerBoxContents, .specialsListBoxContents, .categoryListBoxContents, .additionalImages, .centerBoxContentsSpecials, .centerBoxContentsAlsoPurch, .centerBoxContentsFeatured, .centerBoxContentsNew, .gvBal, .attribImg {
+	border-color: black; 
+    /* product list 小图标的背景 颜色 调整 */
+   /* border-bottom-width: 2em;*/
+    /*border-style:solid;
+    border-right-width:0px;*/
+    margin-top: 0px;
+    margin-bottom: 0px;
+    
+    color: black;
+    background-color: black;
+    text-align: center;
+	}
+
+/*.productListing-data {
+padding: 1.8em 1.3em;
+padding-top: 10em;
+padding-bottom: 20em;
+}*/
+
+/*.productListing-data {
+             margin-left: 10em;
+             padding: 0.5em;
+             border-bottom: 1px solid #cacaca;
+             }*/
+    
+#bestsellers .wrapper {
+	margin: 0em 0em 0em 1.5em;
+	}
+
+#bestsellers ol {
+	padding: 0;
+	margin-left: 1.1em;
+	}
+
+#bestsellers li {
+	padding: 0;
+	margin: 0.3em 0em 0.3em 0em;
+	}
+
+#bannerboxHeading {
+	background-color: #0000CC;
+}
+
+#upProductsHeading {
+	text-align: left;
+	}
+
+#upDateHeading {
+	text-align: right;
+	}
+
+/* categories box parent and child categories */
+A.category-top, A.category-top:visited {
+	color: #000000;
+	text-decoration: none;
+	}
+A.category-links, A.category-links:visited {
+	color: #000000;
+	text-decoration: none;
+	}
+A.category-subs, A.category-products, A.category-subs:visited, A.category-products:visited {
+	color: #000000;
+	text-decoration: none;
+	}
+SPAN.category-subs-parent {
+	font-weight: bold;
+	}
+SPAN.category-subs-selected {
+	font-weight: bold;
+	}
+/* end categories box links */
+
+/*misc*/
+.back {
+    /*border-style:solid; */
+   /* border-right-width:20px;
+    border-left-width: 20px;
+   */
+   /* border-bottom-style: solid;
+    border-top-style: solid;
+    border-left-width: 10em;
+    border-right-width: 10em; */
+    /*font:*/ 
+    background-color: black;
+    margin-top: 0px;
+	float: left;
+	}
+
+.forward, #shoppingCartDefault  {
+    background-color: black;
+    color:  white;
+	float: right;
+	}
+
+.bold {
+	font-weight: bold;
+	}
+
+.rowOdd {
+	background-color: #E8E8E8;
+	height: 1.5em;
+	vertical-align: top;
+	}
+
+.rowEven {
+	background-color: #F0F0F0;
+	height: 1.5em;
+	vertical-align: top;
+	}
+
+.hiddenField {
+	display: none;
+}
+.visibleField {
+	display: inline;
+}
+
+CAPTION {
+	/*display: none;*/
+	}
+
+#myAccountGen li, #myAccountNotify li {
+	margin: 0;
+	} 
+
+.accountTotalDisplay, .accountTaxDisplay {
+	width: 20%;
+	text-align: right;
+	/*vertical-align: top*/
+	}
+
+.accountQuantityDisplay {
+	width: 10%;
+	vertical-align: top
+	}
+
+TR.tableHeading {
+	background-color: #cacaca;
+	height: 2em;
+	}
+
+.productListing-rowheading {
+	background-color: #abbbd3;
+	background-image: url(../images/tile_back.gif);
+	height: 2em;
+	color: #FFFFFF;
+	}
+
+#siteMapList {
+	width: 90%;
+	float: right;
+	}
+
+.ratingRow {
+	margin: 1em 0em 1.5em 0em;
+	}
+
+LABEL#textAreaReviews {
+	font-weight: normal;
+	margin: 1em 0em;
+	}
+
+#popupShippingEstimator, #popupSearchHelp, #popupAdditionalImage, #popupImage, #popupCVVHelp, #popupCouponHelp, #popupAtrribsQuantityPricesHelp, #infoShoppingCart {
+	background-color: #ffffff;
+	}
+.information {padding: 10px 3px; line-height: 150%;}
+
+#shoppingcartBody #shippingEstimatorContent {
+	clear: both;
+	}
+
+.seDisplayedAddressLabel {
+	background-color:#85C285;
+	text-align: center;
+	}
+.seDisplayedAddressInfo {
+	text-transform: uppercase;
+	text-align: center;
+	font-weight: bold;
+	}
+#seShipTo {
+	padding: 0.2em;
+	}
+
+.sideBoxContent a {
+color: #000000;
+}
+
+/* 添加category 首页的title */
+
+#productListHeading {
+display:none; }
+
+/* 添加border 到product listing */
+
+
+/*
+#productListing{
+    
+    padding-top: 0em;
+    padding-bottom: 1em;
+    padding-left: 2em;
+    padding-right: 2em;
+    border: 2px solid #000000;
+    border-left-width: 15px;
+    }
+*/       
+.productListing-rowheading a {color: #000000;}
+
+/* 增加product listing中image和介绍文字的间距 */
+/*#categoryDescription {margin-top: .7em;}*/ 
+
+/* Product listing add space between image */
+.productListing-data {
+float: left;
+padding-top:3px;
+}
+/*page break */
+
+/* space & border between listing items */
+#productListing .productListing-odd td, #productListing .productListing-even td {
+	text-align: left;
+	vertical-align: top;
+	padding:0.5em;
+	margin-bottom: 2em;
+	border-bottom: 3px double #aaccbb;
+	}
+
+/*#productListing .productListing-odd td img, #productListing .productListing-even td img {
+    margin-right: 1.5em;
+    }
+    */
+ /* product 据诶少居左位置 */
+    
+.productName {text-align: left;} 
+
+/* product title left位置 */
+.itemTitle { text-align:left;}
+.itemPrice{text-align:left;}
+.listingName{text-align: left;}
+.listingDescription {text-align:left;} 
+.listingProductPrice{text-align: left;}
+
+/* 移除product介绍 没有包括价格*/
+
+.listingDescription{display: none;
+} 
+/*.listingProductPrice{display: !important;} */
+/* product name/price 居左位置 */
+/*h1#productName 
+{
+	font-family: helvetica, arial, sans-serif;	
+	font-size: 2.0em;
+	text-align: left; 
+	clear: both;}
+*/
+
+/*设置product list图像的间距*/
+.centerBoxContentsProducts img { padding: 0px}
+
+/* delete the advanced search bar from search sidebox */
+#search input+br+a {display: none;} 
+
+/*eliminate the category title*/
+#categoriesHeading {display: none;}
+
+/*eliminate search bar sidebox title in sidebox */
+#searchHeading {display: none;}
+
+/*eliminate information head bar title in sidebox */
+#informationHeading {display: none;}
+
+/*去掉facebook like旁边的文字 "Sign up to see what your friends like" 不确定是否正确*/
+#connect_confirmation_cell {display: none;} 
+
+#addImagecont{
+    /*background-color: red;*/
+    border-top: solid 70px black;
+    border-bottom: solid 70px black;
+    border-left: solid 80px black;
+    border-right: solid 80px black;
+    width: 845px;
+    padding-right: 0px;
+    padding-left: 2px;
+    /*position: fixed;*/
+    }
+    /*#addImagecountTop {
+        height: 0px;
+    }
+    #addImagecountBottom {
+        height: 0px;
+    }*/
+
+/*移除product info page的image */
+#productMainImage {display:none;}
+
+/*移除navigation column two */
+#navColumnTwo {display: none}
+
+/*移除navigation column one */
+#navColumnOne {display: none}
+
+/*移除logo wrapper */
+/*#logoWrapper {display: none}*/
+
+/*移除taglineWrapper */
+/*#tagLineWapper{display: none}*/
+
+#navSuppWrapper {display: none}
+
+#navCatTabs {display: none}
+
+/*#indexProductListCatDescription {clear: both;}
+
+/*#indexBody {display: none}*/
+/*#productDescription {clear: both;}*/
+
+/*字体居中位置*/
+.itemTitle { text-align:center;
+              width: 200px; margin-left: 5em; } 
+
+#siteinfoLegal {display: none;}
+
+/*.productListing-rowheading {display: none;}*/
+
+.cartTotalsDisplay {background-color: white; color: black;}
+
+.cartRemoveItemDisplay {background-color: white;}
+
+.cartQuantityUpdate {background-color: white;}
+
+#cartProdTitle { color: black;
+margin: 0px;
+}
+
+#contactUsDefault .buttonRow {margin:0px; color: white;}
+
+#shoppingCartDefault .buttonRow { margin-top: 0px;}
+
+.cartQuantity {background-color: white;}
+
+#buttonRow {background-color: red;}
+
+#cartSubTotal {color: black;}
+
+#contactUsNoticeContent {color: white;}
+
+#cartEmptyText {color: white;}
+
+#PPECbutton {text-align: right;
+             padding-bottom: 0px;   
+                }
+
+.contactUsForm {color: white;}
+#scQuantityHeading{display: none;}
+
+#navNextPrevWrapper, #centeredContent{background-color: white; text-align: center;} 
+
+#descSubLink {
+    display: none;
+	padding-left:.7em;
+
+	color:#ffffff;
+
+	}
+    
+#categoryDescriptionSub {
+height: 880px;
+/*overflow: scroll;*/
+margin: 80px 0px;
+color: white;
+}
+
+#productDescription {
+    margin-left: 0px;
+    margin-right:0px;
+    
+    font-size: 12px;
+    margin-top: 0px;
+    text-align: center;
+}
+
+#productsListingListingTopLinks { display: none;}
+
+#productsListingListingTopNumber {
+font-size:9pt;
+}
+
+#productsListingListingTopLinks {
+width:685px;
+height:52px;
+background-image:url(../images/paginationbg.png);
+background-repeat:no-repeat;
+background-position:left;
+float:left;
+margin:0px 0px 10px 0px;
+padding:8px 0px 0px 10px;
+}
+
+#productsListingListingTopLinks a {
+font-size:14pt;
+background-image:url(../images/paginationnumberbg.png);
+background-repeat:no-repeat;
+background-position:center;
+width:28px;
+height:34px;
+display:block;
+float:left;
+padding:11px 0px 0px 17px;
+margin:0px 5px 0px 0px;
+text-decoration:none;
+}
+
+#productsListingListingTopLinks a:hover {
+font-size:14pt;
+background-image:url(../images/paginationnumberbg-over.png);
+background-repeat:no-repeat;
+background-position:center;
+width:28px;
+height:34px;
+display:block;
+float:left;
+padding:11px 0px 0px 17px;
+margin:0px 5px 0px 0px;
+text-decoration:none;
+color:#ffffff;
+}
+
+#productsListingListingTopLinks .current {
+float:left;
+font-size:14pt;
+background-image:url(../images/currentbg.png);
+background-repeat:no-repeat;
+background-position:center;
+width:28px;
+height:34px;
+display:block;
+float:left;
+padding:11px 0px 0px 17px;
+margin:0px 5px 0px 0px;
+font-weight:normal;
+}
+
+#productsListingListingBottomNumber {
+font-size:9pt;
+}
+
+#productsListingListingBottomLinks {
+width:685px;
+height:52px;
+background-image:url(../images/paginationbg.png);
+background-repeat:no-repeat;
+background-position:left;
+float:right;
+margin:10px 0px 0px 0px;
+padding:8px 0px 0px 10px;
+}
+
+#productsListingListingBottomLinks a {
+font-size:14pt;
+background-image:url(../images/paginationnumberbg.png);
+background-repeat:no-repeat;
+background-position:center;
+width:28px;
+height:34px;
+display:block;
+float:left;
+padding:11px 0px 0px 17px;
+margin:0px 5px 0px 0px;
+text-decoration:none;
+}
+
+#productsListingListingBottomLinks a:hover {
+font-size:14pt;
+background-image:url(../images/paginationnumberbg-over.png);
+background-repeat:no-repeat;
+background-position:center;
+width:28px;
+height:34px;
+display:block;
+float:left;
+padding:11px 0px 0px 17px;
+margin:0px 5px 0px 0px;
+text-decoration:none;
+color:#ffffff;
+}
+
+#productsListingListingBottomLinks .current {
+float:left;
+font-size:14pt;
+background-image:url(../images/currentbg.png);
+background-repeat:no-repeat;
+background-position:center;
+width:28px;
+height:34px;
+display:block;
+float:left;
+padding:11px 0px 0px 17px;
+margin:0px 5px 0px 0px;
+font-weight:normal;
+}
+
+.navNextPrevList{
+    display: inline;
+    list-style-type: none;
+    margin: 0;
+    padding: 0.5em 0;
+    white-space: nowrap;    
+}
+
+/* 防止W3C validator出现 There is no attribute “allowtransparency”*/
+#iframe {
+    background-color: transparent;
+}
