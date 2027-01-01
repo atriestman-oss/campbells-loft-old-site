@@ -45,7 +45,7 @@
    "step": "installTheme",
    "themeData": {
     "resource": "url",
-    "url": "https://atriestman-oss.github.io/campbells-loft-old-site/wordpress/campbells-loft-theme.zip"
+    "url": "https://atriestman-oss.github.io/campbells-loft-old-site/wordpress/campbells-loft-theme.zip?v=8c883f96"
    },
    "options": {
     "activate": true
@@ -59,7 +59,7 @@
    "progress": {
     "caption": "Loading the items and pages"
    },
-   "code": "<?php require '/wordpress/wp-load.php'; delete_transient('_wc_activation_redirect'); update_option('woocommerce_coming_soon','no'); echo cl_import(); flush_rewrite_rules();"
+   "code": "<?php require '/wordpress/wp-load.php'; $a=microtime(true); delete_transient('_wc_activation_redirect'); update_option('woocommerce_coming_soon','no'); echo cl_import(); $b=microtime(true); flush_rewrite_rules(); update_option('cl_step_log','import '.round($b-$a,1).' rewrite '.round(microtime(true)-$b,1).' boot '.round($a-$_SERVER['REQUEST_TIME_FLOAT'],1));"
   }
  ]
 }
