@@ -45,7 +45,7 @@
    "step": "installTheme",
    "themeData": {
     "resource": "url",
-    "url": "https://atriestman-oss.github.io/campbells-loft-old-site/wordpress/campbells-loft-theme.zip?v=e74eb3ef"
+    "url": "https://atriestman-oss.github.io/campbells-loft-old-site/wordpress/campbells-loft-theme.zip?v=7fced3ed"
    },
    "options": {
     "activate": true
