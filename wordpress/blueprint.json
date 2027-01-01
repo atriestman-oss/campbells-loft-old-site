@@ -1,0 +1,65 @@
+{
+ "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+ "landingPage": "/",
+ "preferredVersions": {
+  "php": "8.3",
+  "wp": "latest"
+ },
+ "features": {
+  "networking": true
+ },
+ "steps": [
+  {
+   "step": "login",
+   "username": "admin"
+  },
+  {
+   "step": "setSiteOptions",
+   "options": {
+    "blogname": "Campbell's Loft",
+    "blogdescription": "Everything for the Space Age Lover",
+    "permalink_structure": "/%postname%/",
+    "blog_public": "0",
+    "woocommerce_coming_soon": "no",
+    "woocommerce_task_list_hidden": "yes",
+    "woocommerce_onboarding_profile": {
+     "skipped": true
+    },
+    "woocommerce_currency": "USD"
+   }
+  },
+  {
+   "step": "installPlugin",
+   "pluginData": {
+    "resource": "wordpress.org/plugins",
+    "slug": "woocommerce"
+   },
+   "options": {
+    "activate": true
+   },
+   "progress": {
+    "caption": "Adding the shop"
+   }
+  },
+  {
+   "step": "installTheme",
+   "themeData": {
+    "resource": "url",
+    "url": "https://atriestman-oss.github.io/campbells-loft-old-site/wordpress/campbells-loft-theme.zip"
+   },
+   "options": {
+    "activate": true
+   },
+   "progress": {
+    "caption": "Adding the Campbell's Loft design"
+   }
+  },
+  {
+   "step": "runPHP",
+   "progress": {
+    "caption": "Loading the items and pages"
+   },
+   "code": "<?php require '/wordpress/wp-load.php'; delete_transient('_wc_activation_redirect'); update_option('woocommerce_coming_soon','no'); echo cl_import(); flush_rewrite_rules();"
+  }
+ ]
+}
